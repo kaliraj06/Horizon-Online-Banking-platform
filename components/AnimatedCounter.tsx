@@ -1,8 +1,10 @@
+'use client';
+
 import CountUp from "react-countup";
 
 const AnimatedCounter = ({ amount }: { amount: number }) => {
   return (
-    <div className="w-full">
+    <span className="w-full">
       
         <CountUp
           decimals={2}
@@ -13,7 +15,7 @@ const AnimatedCounter = ({ amount }: { amount: number }) => {
         />
 
       
-    </div>
+    </span>
   );
 }
 export default AnimatedCounter
